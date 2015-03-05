@@ -1,5 +1,5 @@
 * Layout Elements
-  - Column/grid system
+  - <strike>Column/grid system</strike>
   - Sections (with background, optional title)
   - Separator
 
