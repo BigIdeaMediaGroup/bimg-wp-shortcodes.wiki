@@ -16,5 +16,5 @@
   - Modal Popup
 
 * Controls
-  - Buttons (optional class, fixed class for default styling)
+  - Buttons (link, optional class, fixed class for default styling)
   - Contact Form
