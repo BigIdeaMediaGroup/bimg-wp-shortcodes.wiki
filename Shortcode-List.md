@@ -4,7 +4,7 @@
   - <strike>Separator (optional class)</strike>
 
 * Content Containers
-  - Tabs
+  - <strike>Tabs</strike>
   - Toggle Boxes
   - Tagline Boxes / Call to Action
   - Post Slider
