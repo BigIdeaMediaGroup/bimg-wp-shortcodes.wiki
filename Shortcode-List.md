@@ -1,7 +1,7 @@
 * Layout Elements
   - <strike>Column/grid system</strike>
   - Sections (with background, optional title)
-  - Separator
+  - Separator (optional class)
 
 * Content Containers
   - Tabs
@@ -16,5 +16,5 @@
   - Modal Popup
 
 * Controls
-  - Buttons
+  - Buttons (optional class, fixed class for default styling)
   - Contact Form
