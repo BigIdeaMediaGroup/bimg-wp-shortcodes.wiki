@@ -16,5 +16,5 @@
   - Modal Popup
 
 * Controls
-  - Buttons (link, optional class, fixed class for default styling)
+  - <strike>Buttons</strike> (just finish _target options)
   - Contact Form
