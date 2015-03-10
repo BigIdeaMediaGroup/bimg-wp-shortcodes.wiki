@@ -1,6 +1,6 @@
 * Layout Elements
   - <strike>Column/grid system</strike>
-  - Sections (with background, optional title)
+  - <strike>Sections (with background, optional title)</strike>
   - <strike>Separator (optional class)</strike>
 
 * Content Containers
