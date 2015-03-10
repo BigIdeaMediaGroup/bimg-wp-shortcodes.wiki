@@ -17,4 +17,4 @@
 
 * Controls
   - <strike>Buttons</strike> (just finish _target options)
-  - Contact Form
+  - <strike>Contact Form</strike> (use contact form 7)
