@@ -5,15 +5,15 @@
 
 * Content Containers
   - <strike>Tabs</strike>
-  - Toggle Boxes
-  - Tagline Boxes / Call to Action
-  - Post Slider
+  - <strike>Toggle Boxes</strike>
+  - Tagline Boxes / Call to Action (Unnecessary?)
+  - Post Slider ( Use existing solution)
     + Testimonials
     + Customers
     + Portfolio
-  - Content Boxes / Services / Features
-  - Team Members
-  - Modal Popup
+  - Content Boxes / Services / Features (Unnecessary?)
+  - Team Members (Unnecessary?)
+  - <strike>Modal Popup</strike>
 
 * Controls
   - <strike>Buttons</strike> (just finish _target options)
