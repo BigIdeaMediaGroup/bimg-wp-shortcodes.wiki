@@ -15,7 +15,7 @@
   - Team Members (Unnecessary?)
   - <strike>Modal Popup</strike>
   - Code Block (bypass WP's texturize/sanitize/escape tyranny)
-  - Text Block (bypass WP texturizing)
+  - Text Block (allows use of semantic structural tags within containing shortcodes)
 
 * Controls
   - <strike>Buttons</strike> (just finish _target options)
