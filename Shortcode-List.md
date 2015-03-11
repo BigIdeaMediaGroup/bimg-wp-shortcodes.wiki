@@ -14,6 +14,7 @@
   - Content Boxes / Services / Features (Unnecessary?)
   - Team Members (Unnecessary?)
   - <strike>Modal Popup</strike>
+  - Code Block (bypass WP texturizing/stripping)
 
 * Controls
   - <strike>Buttons</strike> (just finish _target options)
