@@ -18,3 +18,6 @@
 * Controls
   - <strike>Buttons</strike> (just finish _target options)
   - <strike>Contact Form</strike> (use contact form 7)
+
+* Objects
+  - Images (id, class, image-id, image-url)
