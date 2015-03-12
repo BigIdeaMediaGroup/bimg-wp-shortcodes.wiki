@@ -18,8 +18,9 @@
   - Text Block (allows use of semantic structural tags within containing shortcodes)
 
 * Controls
-  - <strike>Buttons</strike> (just finish _target options)
+  - <strike>Buttons</strike>
   - <strike>Contact Form</strike> (use contact form 7)
 
 * Objects
-  - Images (id, class, image-id, image-url)
+  - <strike>Images (id, class, image-id, image-url)</strike>
+  - <strike>Image Slider</strike>
