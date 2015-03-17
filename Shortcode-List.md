@@ -7,15 +7,10 @@
   - <strike>Tabs</strike>
   - <strike>Toggle Boxes</strike>
   - Tagline Boxes / Call to Action (Unnecessary?)
-  - Post Slider ( Use existing solution)
-    + Testimonials
-    + Customers
-    + Portfolio
-  - Content Boxes / Services / Features (Unnecessary?)
-  - Team Members (Unnecessary?)
+  - <strike> Post Slider ( Use existing solution)</strike>
+    + <strike>Testimonials</strike>
   - <strike>Modal Popup</strike>
-  - Code Block (bypass WP's texturize/sanitize/escape tyranny)
-  - Text Block (allows use of semantic structural tags within containing shortcodes)
+  - <strike>Code Block (bypass WP's texturize/sanitize/escape tyranny)</strike>
 
 * Controls
   - <strike>Buttons</strike>
